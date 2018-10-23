@@ -1,3 +1,3 @@
 ### Standard operating procedures
-[Uploading LifeCycle variables]()
-[Uploading additional variables]()
+* [Uploading LifeCycle variables]()
+* [Uploading additional variables]()
