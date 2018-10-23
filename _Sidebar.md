@@ -1,3 +1,5 @@
-### Standard operating procedures
+#### Joining LifeCycle
 * [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables)
 * [Additional variables]()
+
+#### 
