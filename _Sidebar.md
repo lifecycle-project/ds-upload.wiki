@@ -1,5 +1,3 @@
-# LifeCycle project
-
-## Standard operating procedures
+### Standard operating procedures
 [Uploading LifeCycle variables]()
 [Uploading additional variables]()
