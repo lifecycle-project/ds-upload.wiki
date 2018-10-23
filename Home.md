@@ -1,1 +1,5 @@
-Welcome to the analysis-protocols wiki!
+Welcome to the LifeCycle project
+
+### Standard operating procedures
+
+### 
