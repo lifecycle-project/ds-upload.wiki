@@ -1,1 +1,0 @@
-Welcome to the LifeCycle project standard operating procedures
