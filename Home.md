@@ -1,7 +1,7 @@
 Welcome to the LifeCycle project
 
 ### Joining LifeCycle
-1. Harmonise your data (check [harmonisation guide]())
+1. Harmonise your data according to the [harmonisation guide]()
 2. Uploaded the [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables) and harmonised data
 3. *(when needed)* Uploaded the [additional variables](https://github.com/lifecycle-project/analysis-protocols/wiki/additional-variables) and corresponding harmonised data
 4. [Create views](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/5-Harmonisation-and-Federated-Analysis#create-view-to-hold-the-harmonised-data) to select the right variable set and [create users](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/5-Harmonisation-and-Federated-Analysis#give-users-permissions-to-edit-data-dictionary-and-view-summaries) in Opal to expose the views to the other cohorts
