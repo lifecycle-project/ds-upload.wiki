@@ -5,5 +5,5 @@
 * [Additional variables](https://github.com/lifecycle-project/analysis-protocols/wiki/Additional-variables)
 
 #### Managing your data
-* [Create views for you research]
-* [Add user to distribute rights on the views]
+* [Create views for you research](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/5-Harmonisation-and-Federated-Analysis#create-view-to-hold-the-harmonised-data)
+* [Add user to distribute rights on the views]()
