@@ -1,8 +1,8 @@
 The following directory structure should be used.
 
-- sample_analysis
-  - NINFEA
-    - sample_analysis_ninfea.R
+- [sample_analysis](https://github.com/lifecycle-project/analysis-protocols/tree/master/R/sample_analysis)
+  - [NINFEA](https://github.com/lifecycle-project/analysis-protocols/tree/master/R/sample_analysis/NINFEA)
+    - [sample_analysis_ninfea.R](https://github.com/lifecycle-project/analysis-protocols/blob/master/R/sample_analysis/NINFEA/practicalexperiment4.R)
   - SWS
     - sample_analysis_sws.R
   - DNBC
