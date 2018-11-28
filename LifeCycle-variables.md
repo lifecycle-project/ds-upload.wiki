@@ -6,7 +6,7 @@ The data dictionary needed for the LifeCycle variables is located here: [data di
 >note: If you do not want to use Excel and CSV you can also use SPSS, STATA or SASS. You can see how you upload them here: [uploading other filetypes](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/4-Transfer-study-specific-data-into-Opal#uploading-data-into-opal---spss-sas-and-stata)
 
 ## Uploading the actual data
-You have to upload the actual data by CSV 
+You have to upload the actual data in CSV-format. It could be that you can skip this step when you uploaded your data in SPSS, SAS or STATA. In most cases you will be using CSV.
 
->note
+>note: Be advised: check the datatypes when you upload your data in SPSS, SAS or STATA. It may differ from the actual datatype that is described in the data dictionary.
 
