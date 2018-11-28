@@ -1,4 +1,6 @@
-Welcome to the LifeCycle project
+Welcome to the LifeCycle project.
+
+When you want to join LifeCycle you can contact lifecycle@erasmusmc.nl.
 
 ### Joining LifeCycle
 1. Harmonise your data according to the [harmonisation guide]()
