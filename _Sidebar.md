@@ -9,7 +9,7 @@
 * [Add user to distribute rights on the views](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/5-Harmonisation-and-Federated-Analysis#give-users-permissions-to-edit-data-dictionary-and-view-summaries)
 
 #### Doing analysis
-* [Sample analysis]
+* [Sample analysis](https://github.com/lifecycle-project/analysis-protocols/wiki/Sample-analysis)
 
 ##### Use experimental features in DataSHIELD
 * [Setup Opal with the right disclosure parameters]
