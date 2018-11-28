@@ -8,6 +8,9 @@
 * [Create views for you research](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/5-Harmonisation-and-Federated-Analysis#create-view-to-hold-the-harmonised-data)
 * [Add user to distribute rights on the views](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/5-Harmonisation-and-Federated-Analysis#give-users-permissions-to-edit-data-dictionary-and-view-summaries)
 
-#### Use experimental features in DataSHIELD
+#### Doing analysis
+* [Sample analysis]
+
+##### Use experimental features in DataSHIELD
 * [Setup Opal with the right disclosure parameters]
 * [Install clientside and serverside packages]
