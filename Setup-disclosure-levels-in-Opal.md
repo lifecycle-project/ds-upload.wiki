@@ -1,4 +1,8 @@
-When you want to use experimental features in DataSHIELD you need to set a few disclosure levels in Opal. You can do this by logging into Opal as **administrator**. Navigate to *Administration* --> *DataSHIELD* --> *Options* --> *Add R-option* and then adding the following values:
+When you want to use experimental features in DataSHIELD you need to set a few disclosure levels in Opal. You can do this by logging into Opal as **administrator**. Navigate to 
+
+*Administration* --> *DataSHIELD* --> *Options* --> *Add R-option* 
+
+And then add the following values.
 
 | name                    | value |
 |-------------------------|-------|
