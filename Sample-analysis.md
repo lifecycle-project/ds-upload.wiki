@@ -1,4 +1,4 @@
-The following directory structure should be used.
+When you run a workshop in the R-group you should post your script files into the following directory structure.
 
 - [sample_analysis](https://github.com/lifecycle-project/analysis-protocols/tree/master/R/sample_analysis)
   - [NINFEA](https://github.com/lifecycle-project/analysis-protocols/tree/master/R/sample_analysis/NINFEA)
@@ -8,5 +8,7 @@ The following directory structure should be used.
   - DNBC
     - sample_analysis_dnbc.R
   - etc.
-  
-In the sample analysis directory you can work on the same file, but it is not recommended.
+
+This way we can maintain a single source of sample analysis and work on a shared knowledge base. 
+
+>note: In the sample analysis directory you can work on the same file, but it is not recommended.
