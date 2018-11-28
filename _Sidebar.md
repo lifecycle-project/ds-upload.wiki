@@ -12,6 +12,6 @@
 * [Sample analysis](https://github.com/lifecycle-project/analysis-protocols/wiki/Sample-analysis)
 * [Real analysis](https://github.com/lifecycle-project/analysis-protocols/wiki/Real-analysis)
 
-#### Use experimental features in DataSHIELD
+#### Experimental features
 * [Setup Opal with the right disclosure parameters](https://github.com/lifecycle-project/analysis-protocols/wiki/Setup-disclosure-levels-in-Opal)
 * [Install clientside and serverside packages](https://github.com/lifecycle-project/analysis-protocols/wiki/Install-client-and-server-packages-in-RStudio)
