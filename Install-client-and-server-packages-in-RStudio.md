@@ -8,7 +8,7 @@ You need a devtools package to install sources from github in RStudio.
 install.packages("devtools")
 ```
 ## DataSHIELD client packages (RStudio for instance)
-You can use ```install.packages("datashield/dsBetaTestClient")``` to upgrade. You do not need to remove the package.
+You can use ```install_github("datashield/dsBetaTestClient")``` to upgrade. You do not need to remove the package.
 
 ## DataSHIELD server packages (Opal RServer)
 You can install the packages client-side on the opal instance (check https://cran.obiba.org/web/opaladmin/). You have to login as administrator on Opal in RStudio. So use the same credentials as you login to the Opal webinterface.
