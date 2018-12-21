@@ -1,7 +1,7 @@
 ### Joining LifeCycle
 
 #### Setup environment
-* [Configuration manual]()
+* [Configuration manual](https://tinyurl.com/ybfef45y)
 
 #### Harmonising data
 * [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables)
