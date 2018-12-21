@@ -1,6 +1,7 @@
 ### Joining LifeCycle
 
-#### Setup the server
+#### Setup environment
+* [Configuration manual]()
 
 #### Harmonising data
 * [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables)
