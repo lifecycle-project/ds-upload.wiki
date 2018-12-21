@@ -7,7 +7,7 @@ When you want to join LifeCycle you can contact lifecycle@erasmusmc.nl.
 | Task  | Action | Resource | Contact |
 |-------|--------|----------|---------|
 | 1.1.1 | Harmonise your data according to the [harmonisation guide]()| | DNBC |
-| 1.1.2 | Uploaded the [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables) and harmonised data | | UMCG |
+| 1.1.2 | Uploaded the [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables) and harmonised data | http://catalogue.lifecycle-project.eu | UMCG |
 | 1.1.3 | Setup a VM’s according this specification (make sure you expose the server via https) | https://tinyurl.com/ybfef45y | UMCG |
 | 1.1.4 | Configure an update scheme to update you Opal with security updates | | UMCG | 
 | 1.1.5 | Setup firewall rules which only make the instance available for your own network | | UMCG |
