@@ -20,6 +20,6 @@ When you want to join LifeCycle please following the protocol below.
 | Task  | Action | Resource |Contact  |
 |-------|--------|----------|---------|
 | 2.1 | Contact LifeCycle to get clearance for participation | lifecycle@erasmusmc.nl | |
-| Resume with task 1.1.1 |
+| Resume with task 1.1 |
 
 
