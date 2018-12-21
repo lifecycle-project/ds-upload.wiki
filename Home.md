@@ -1,8 +1,8 @@
 Welcome to the LifeCycle project.
 
-When you want to join LifeCycle you can contact lifecycle@erasmusmc.nl.
+When you want to join LifeCycle please following the protocol below.
 
-### Joining LifeCycle as part of LifeCycle
+### 1. Joining the analysis platform as part of LifeCycle
 
 | Task  | Action | Resource | Contact |
 |-------|--------|----------|---------|
@@ -14,3 +14,9 @@ When you want to join LifeCycle you can contact lifecycle@erasmusmc.nl.
 | 1.1.6 | Setup firewall rules to connect with the analysis server | | UMCG |
 | 1.1.7 | Add your server to the monitoring tool by sending an email to molgenis-support@umcg.nl | | UMCG |
 | 1.1.8 | Upload you harmonised data into Opal |  | ALL |
+
+| Task  | Action | Resource | Contact |
+| 1.2.1 | Contact LifeCycle to get clearance for participation | lifecycle@erasmusmc.nl | 
+| Resume with task 1.1.1 |||
+
+
