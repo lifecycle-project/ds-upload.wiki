@@ -15,6 +15,8 @@ When you want to join LifeCycle please following the protocol below.
 | 1.1.7 | Add your server to the monitoring tool by sending an email to molgenis-support@umcg.nl | | UMCG |
 | 1.1.8 | Upload you harmonised data into Opal |  | ALL |
 
+### 2. Joining the analysis platform as a new cohort
+
 | Task  | Action | Resource |Contact  |
 |-------|--------|----------|---------|
 | 1.2.1 | Contact LifeCycle to get clearance for participation | lifecycle@erasmusmc.nl | |
