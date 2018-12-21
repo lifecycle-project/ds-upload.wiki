@@ -16,7 +16,7 @@ When you want to join LifeCycle please following the protocol below.
 | 1.1.8 | Upload you harmonised data into Opal |  | ALL |
 
 | Task  | Action | Resource | Contact |
-| 1.2.1 | Contact LifeCycle to get clearance for participation | lifecycle@erasmusmc.nl | 
+| 1.2.1 | Contact LifeCycle to get clearance for participation | lifecycle@erasmusmc.nl | |
 | Resume with task 1.1.1 |||
 
 
