@@ -23,8 +23,7 @@ server <- c("opal")
 url <- c("https://opal.test.molgenis.org")
 username <- c("user")
 password <- c("password")
-table <- c("TEST.expirement")
-logindata <- data.frame(server,url,username,password,table)
+logindata <- data.frame(server,url,username,password)
 #logout just in case
 datashield.logout(opals)
 #log in
