@@ -1,10 +1,6 @@
 ### Joining LifeCycle
 
-#### Environment
-* [Setup the environment](https://tinyurl.com/ybfef45y)
-* [Maintain environment]()
-* [Update environment]()
-* [Install new DataSHIELD package]()
+
 
 #### Harmonising data
 * [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables)
@@ -17,3 +13,9 @@
 #### Experimental features
 * [Setup Opal with the right disclosure parameters](https://github.com/lifecycle-project/analysis-protocols/wiki/Setup-disclosure-levels-in-Opal)
 * [Install clientside and serverside packages](https://github.com/lifecycle-project/analysis-protocols/wiki/Install-client-and-server-packages-in-RStudio)
+
+#### Environment
+* [Setup the environment](https://tinyurl.com/ybfef45y)
+* [Maintain environment]()
+* [Update environment]()
+* [Install new DataSHIELD package]()
