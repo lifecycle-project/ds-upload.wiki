@@ -6,7 +6,9 @@ You have to perform the steps below to make yourself part of the analysis platfo
 * Signup on the [LifeCycle Github](https://github.com/lifecycle-project/analysis-tutorials/blob/master/README.md)
 * Signup on the [analysis platform](https://analysis.lifecycle-project.eu)
 
-## For Data managers
+## For data managers
+To actually do analysis you have to harmonise you data and upload it to the central LifeCycle catalogue and your own Opal instance as well.
+
 ### Data dictionary
 The data dictionary needed for the LifeCycle variables is located here: [data dictionary](https://github.com/lifecycle-project/analysis-protocols/blob/master/opal/data-dictionairies/lifecycle/data_dictionary.xlsx). You need to upload it by following these steps.
 
