@@ -9,7 +9,9 @@ You probably do not need all the data in the whole catalogue. So you have determ
 To access the view you can create research users and attach them to the view. A description can be found here.
 * [Add user to distribute rights on the views](https://github.com/interconnectDiabetes/Standard_operating_procedures/wiki/5-Harmonisation-and-Federated-Analysis#give-users-permissions-to-edit-data-dictionary-and-view-summaries)
 
-#### Setup repository
+#### Start coding
+When you are trying to solve a research question you have to start coding. Because you are working in a network of cohorts that participate in solving you research question you need a way to share your code. We use Github at this moment. The protocol to use Github is found here.
+
 For each new research question create a new repository on https://github.com/lifecycle-project/
 
 - For instance: https://github.com/lifecycle-project/new_research_question.git
