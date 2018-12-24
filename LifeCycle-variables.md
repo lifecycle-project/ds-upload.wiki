@@ -10,3 +10,8 @@ You have to upload the actual data in CSV-format. It could be that you can skip 
 
 >note: Be advised: check the datatypes when you upload your data in SPSS, SAS or STATA. It may differ from the actual datatype that is described in the [data dictionary](https://github.com/lifecycle-project/analysis-protocols/blob/master/opal/data-dictionairies/lifecycle/data_dictionary.xlsx).
 
+## For researchers
+You have to perform the steps below to make yourself part of the analysis platform and have access to services like Github and RStudio.
+
+* Signup on the [LifeCycle Github](https://github.com/lifecycle-project/analysis-tutorials/blob/master/README.md)
+* Signup on the [analysis platform](https://analysis.lifecycle-project.eu)
