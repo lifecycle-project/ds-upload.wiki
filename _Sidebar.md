@@ -2,9 +2,9 @@
 
 #### Environment
 * [Setup the environment](https://tinyurl.com/ybfef45y)
-* [Maintain environment]
-* [Update environment]
-* [Install new DataSHIELD package]
+* [Maintain environment]()
+* [Update environment]()
+* [Install new DataSHIELD package]()
 
 #### Harmonising data
 * [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables)
