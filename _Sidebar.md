@@ -14,6 +14,6 @@
 
 #### [Environment](https://github.com/lifecycle-project/analysis-protocols/wiki/environment)
 * [Setup the environment](https://tinyurl.com/ybfef45y)
-* [Maintain environment]()
-* [Update environment]()
-* [Install new DataSHIELD package]()
+* [Maintain environment](https://github.com/lifecycle-project/analysis-protocols/wiki/maintain-environment)
+* [Update environment](https://github.com/lifecycle-project/analysis-protocols/wiki/update-environment)
+* [Install new DataSHIELD version](https://github.com/lifecycle-project/analysis-protocols/wiki/update-datashield)
