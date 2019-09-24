@@ -29,7 +29,7 @@ You have to upload the actual data in CSV-format. However you can import your da
 ```R
 library(lifecycleProject)
 lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'my-pw')
-lc.reshape(input_path = 'C:\MyDocuments\source_file.sav', input_format = 'SPSS')
+lc.reshape.core(input_path = 'C:\MyDocuments\source_file.sav', input_format = 'SPSS')
 ```
 
 You have your data files now uploaded to Opal. You can now import them in your already existing table structure.
