@@ -1,6 +1,6 @@
 
 #### Determine your partners
-When you want to start an analysis upon the LifeCycle catalogue. You have to find out which cohorts can supply the data you need to do the analysis. That way you know which cohorts need to do some actions in Opal to make the data available.
+When you want to start an analysis upon the [LifeCycle catalogue](http://catalogue.lifecycle-project.eu). You have to find out which cohorts can supply the data you need to do the analysis. That way you know which cohorts need to do some actions in Opal to make the data available.
 
 #### Managing your research data
 You probably do not need all the data in the whole catalogue. So you have determine which data you actually need. At that moment you can create views. Each cohort has to to create the same  view of the variables that you want to include. The manual to do this is places below.
