@@ -35,3 +35,6 @@ lc.reshape(input_path = 'C:\MyDocuments\source_file.sav', input_format = 'SPSS')
 You have your data files now uploaded to Opal. You can now import them in your already existing table structure.
 
 * Go to Opal --> Projects --> lifecycle_x_x --> Import
+* Select the uploaded file and proceed with importing
+
+It will match your data dictionary and determine which variables are matched or not. You can re-upload the source files as often as needed.
