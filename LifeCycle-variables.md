@@ -15,15 +15,16 @@ See: [installation guide](https://github.com/lifecycle-project/analysis-protocol
 >IMPORTANT: for troubleshooting check: [troubleshooting guide](https://github.com/lifecycle-project/analysis-protocols/blob/master/TROUBLESHOOTING.md)
 
 #### Data dictionary
-You can upload and import the data dictionary you want in one run.
+You can upload and import the data dictionary you want in one run. You need to specify the data dictionary version, your cohort identifier and you own version of your data upload. 
 
 ```R
 library(lifecycleProject)
 lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'my-pw')
+lc.populate.core(cohort_id = 'dnbc', dict_version = '1_0', data_version = '1_0')
 ```
 
 #### Importing the actual data
-You have to upload the actual data in CSV-format. You can run the reshape script to upload your data in one run.
+You have to upload the actual data in CSV-format. However you can import your data into the reshaping command in whatever format you like (Stata, SPSS, SAS or CSV). You can run the reshape script to upload your data in one run.
 
 ```R
 library(lifecycleProject)
