@@ -12,7 +12,7 @@ To actually do analysis you have to harmonise you data and upload it to the cent
 ### Installing the LifeCycle R-package
 See: [installation guide](https://github.com/lifecycle-project/analysis-protocols/blob/master/README.md)
 
->IMPORTANT: for troubleshooting check: [installation guide](https://github.com/lifecycle-project/analysis-protocols/blob/master/TROUBLESHOOTING.md)
+>IMPORTANT: for troubleshooting check: [troubleshooting guide](https://github.com/lifecycle-project/analysis-protocols/blob/master/TROUBLESHOOTING.md)
 
 #### Data dictionary
 You can upload and import the data dictionary you want in one run.
