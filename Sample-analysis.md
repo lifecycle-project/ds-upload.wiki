@@ -25,8 +25,8 @@ We have now defined a toolset to do the sample analysis.
 ### Testing new DataSHIELD functionality with dsBetaTest
 To test new functionality we have created a development environment which can be found here:
 
-- https://opal.dev.molgenis.org
-- https://analysis.dev.molgenis.org (RStudio with DataSHIELD)
+- https://cohort-opal2.test.molgenis.org
+- https://analysis.test.molgenis.org (RStudio with DataSHIELD)
 
 ### Generating data with gcipdr
 Check https://github.com/bonorico
