@@ -7,7 +7,7 @@ lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'm
 lc.populate.core(cohort_id = 'dnbc', dict_version = '1_1', data_version = '1_0')
 ```
 
-Version 1.1 contains the variables from WP3. Please check: [changelog](https://github.com/lifecycle-project/analysis-protocols/blob/master/changelogs/DICTIONARY_CHANGELOG.md)
+Version 1.1 contains the variables from WP3. Please check: [changelog](https://github.com/lifecycle-project/analysis-protocols/blob/master/changelogs/DICTIONARY_CHANGELOG.md).
 
 For uploading the data you can use the same reshape script as before, assuming your source file is a collection of the work package 1 en 3 variables.
 
@@ -16,7 +16,6 @@ library(lifecycleProject)
 lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'my-pw')
 lc.reshape(input_path = 'C:\MyDocuments\source_file.sav', input_format = 'SPSS')
 ```
-
 
 ### Work Package 4, 5 and 6
 The work packages 4, 5 and 6 are combined in three new tables:
@@ -32,3 +31,7 @@ library(lifecycleProject)
 lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'my-pw')
 lc.populate.outcome(cohort_id = 'dnbc', dict_version = '1_0', data_version = '1_0')
 ```
+
+Reshaping works the same:
+
+
