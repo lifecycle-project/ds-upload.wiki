@@ -14,7 +14,7 @@ For uploading the data you can use the same reshape script as before, assuming y
 ```R
 library(lifecycleProject)
 lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'my-pw')
-lc.reshape.core()
+lc.reshape(input_path = 'C:\MyDocuments\source_file.sav', input_format = 'SPSS')
 ```
 
 
