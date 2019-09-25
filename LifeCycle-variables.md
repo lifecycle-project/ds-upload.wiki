@@ -23,6 +23,10 @@ lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'm
 lc.populate.core(cohort_id = 'dnbc', dict_version = '1_0', data_version = '1_0')
 ```
 
+Or
+
+Check youtube channel: https://www.youtube.com/channel/UCrenSIv4N-unFsVuPR_xqZA?view_as=subscriber
+
 #### Importing the actual data
 You have to upload the actual data in CSV-format. However you can import your data into the reshaping command in whatever format you like (Stata, SPSS, SAS or CSV). You can run the reshape script to upload your data in one run.
 
@@ -32,9 +36,17 @@ lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'm
 lc.reshape.core(input_path = 'C:\MyDocuments\source_file.sav', input_format = 'SPSS')
 ```
 
+Or
+
+Check youtube channel: https://www.youtube.com/channel/UCrenSIv4N-unFsVuPR_xqZA?view_as=subscriber
+
 You have your data files now uploaded to Opal. You can now import them in your already existing table structure.
 
 * Go to Opal --> Projects --> lifecycle_x_x --> Import
 * Select the uploaded file and proceed with importing
+
+Or
+
+Check youtube channel: https://www.youtube.com/channel/UCrenSIv4N-unFsVuPR_xqZA?view_as=subscriber
 
 It will match your data dictionary and determine which variables are matched or not. You can re-upload the source files as often as needed.
