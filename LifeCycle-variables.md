@@ -17,7 +17,7 @@ See: [installation guide](https://github.com/lifecycle-project/analysis-protocol
 #### Data dictionary
 You can upload and import the data dictionary you want in one run. You need to specify the data dictionary version, your cohort identifier and you own version of your data upload. 
 
-Check youtube channel: [lifecycle-project](https://youtu.be/ZBJu8EG3F3g)
+Check youtube channel: [import data dictionary](https://youtu.be/ZBJu8EG3F3g)
 
 Or execute these commands in your R-console:
 
@@ -30,7 +30,7 @@ lc.populate.core(cohort_id = 'dnbc', dict_version = '1_0', data_version = '1_0')
 #### Importing the actual data
 You have to upload the actual data in CSV-format. However you can import your data into the reshaping command in whatever format you like (Stata, SPSS, SAS or CSV). You can run the reshape script to upload your data in one run.
 
-Check youtube channel: [lifecycle-project](https://youtu.be/B96EFtt6zks)
+Check youtube channel: [upload data](https://youtu.be/B96EFtt6zks)
 
 Or execute these commands in your R-console:
 
@@ -42,7 +42,7 @@ lc.reshape.core(input_path = 'C:\MyDocuments\source_file.sav', input_format = 'S
 
 You have your data files now uploaded to Opal. You can now import them in your already existing table structure.
 
-Check youtube channel: [lifecycle-project](https://youtu.be/7I_ochnbXqc)
+Check youtube channel: [import data into Opal](https://youtu.be/7I_ochnbXqc)
 
 Or execute these actions:
 
