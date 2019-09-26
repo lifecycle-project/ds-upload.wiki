@@ -1,5 +1,5 @@
 ## A bit of background
-A major aim of LifeCycle is to bring together massive amounts of data from existing pregnancy and child cohorts and biobanks into one open and sustainable, multi-disciplinary EU Child Cohort Network. To create this network, data from participating cohorts needs to be harmonised - that is, disparate datasets need to be transformed into one cohesive dataset. The harmonisation manuals from the different work packages can be found here: [harmonisation manual]().
+A major aim of LifeCycle is to bring together massive amounts of data from existing pregnancy and child cohorts and biobanks into one open and sustainable, multi-disciplinary EU Child Cohort Network. To create this network, data from participating cohorts need to be harmonised - that is, disparate datasets need to be transformed into one cohesive dataset. The harmonisation manuals from the different work packages can be found here: [harmonisation manual]().
 
 To ensure sure that the EU Child Cohort Network is both open and sustainable, LifeCycle is using the data-sharing platform DataSHIELD and the data warehouse Opal. 
 
