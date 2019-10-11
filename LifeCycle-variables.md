@@ -22,7 +22,7 @@ To simplify the upload and importing of data dictionaries, LifeCycle has written
 
 A video guiding you through the process can be found here:
 
-Check youtube channel: <a href="https://youtu.be/XBG6-V9lYMI" target="_blank">import data dictionary</a>
+Check youtube channel: (https://youtu.be/XBG6-V9lYMI)[import data dictionary]
 
 Alternatively, execute these commands in your R-console:
 
