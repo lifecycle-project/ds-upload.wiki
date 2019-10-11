@@ -1,4 +1,4 @@
-## A bit of background
+## Background
 A major aim of LifeCycle is to bring together massive amounts of data from existing pregnancy and child cohorts and biobanks into one open and sustainable, multi-disciplinary EU Child Cohort Network. To create this network, data from participating cohorts need to be harmonised - that is, disparate datasets need to be transformed into one cohesive dataset. The harmonisation manuals from the different work packages can be found here: [harmonisation manual]().
 
 To ensure sure that the EU Child Cohort Network is both open and sustainable, LifeCycle is using the data-sharing platform DataSHIELD and the data warehouse Opal. 
@@ -37,7 +37,7 @@ To facilitate data upload to Opal and ensure data are in the correct format, Lif
 
 A video guiding you through the process can be found here:
 
-Check youtube channel: [upload data](https://youtu.be/B96EFtt6zks)
+Check youtube channel: [upload data](https://youtu.be/e2djh33_dtg)
 
 Alternatively, execute these commands in your R-console:
 
@@ -46,6 +46,8 @@ library(lifecycleProject)
 lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'my-pw')
 lc.reshape.core(input_path = 'C:\MyDocuments\source_file.sav', input_format = 'SPSS')
 ```
+
+>**IMPORTANT** You can specify your upload format! So you do not have to export to CSV first. Supported upload formats are: 'SPSS', 'SAS', 'STATA' and 'CSV'.
 
 Having run these commands, your data will now be uploaded to Opal. You can now import these data into the tables you created above by running the "lc.populate" function.
 
