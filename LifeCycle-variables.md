@@ -53,7 +53,7 @@ Having run these commands, your data will now be uploaded to Opal. You can now i
 
 A video guiding you through the process can be found here:
 
-Check youtube channel: [import data into Opal](https://youtu.be/7I_ochnbXqc)
+Check youtube channel: [import data into Opal](https://youtu.be/caVS8uL5VCg)
 
 Alternatively, execute these actions:
 
