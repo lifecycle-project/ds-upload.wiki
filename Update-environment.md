@@ -2,7 +2,7 @@
 DataSHIELD setup consists of 3 components:
 - DataSHIELD clientside packages (hosted on the central analysis server)
 - Opal (hosted on the several nodes in the network)
-- DataSHIELD serverside packages (contained in and managed by Opal)
+- [DataSHIELD serverside packages (contained in and managed by Opal)](#updating-datashield-serverside-packages)
 
 #### Updating DataSHIELD serverside packages
 If you need to upgrade to a new version of the DataSHIELD serverside packages there are a few prerequiaites:
