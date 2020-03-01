@@ -1,7 +1,7 @@
 ### Joining LifeCycle
 
 #### [Harmonising data](https://github.com/lifecycle-project/analysis-protocols/wiki/harmonising-data)
-* [Adding variables](https://github.com/lifecycle-project/analysis-protocols/wiki/Uploading-variables-in-DataSHIELD)
+* [Uploading variables to DataSHIELD](https://github.com/lifecycle-project/analysis-protocols/wiki/Uploading-variables-in-DataSHIELD)
 * [Adding variables](https://github.com/lifecycle-project/analysis-protocols/wiki/Adding-variables)
 
 #### [Doing analysis](https://github.com/lifecycle-project/analysis-protocols/wiki/doing-analysis)
