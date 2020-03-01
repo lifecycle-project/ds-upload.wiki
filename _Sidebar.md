@@ -1,8 +1,7 @@
 ### Joining LifeCycle
 
 #### [Harmonising data](https://github.com/lifecycle-project/analysis-protocols/wiki/harmonising-data)
-* [LifeCycle variables](https://github.com/lifecycle-project/analysis-protocols/wiki/LifeCycle-variables)
-* [Additional variables](https://github.com/lifecycle-project/analysis-protocols/wiki/Additional-variables)
+* [Adding variables](https://github.com/lifecycle-project/analysis-protocols/wiki/Adding-variables)
 
 #### [Doing analysis](https://github.com/lifecycle-project/analysis-protocols/wiki/doing-analysis)
 * [Sample analysis](https://github.com/lifecycle-project/analysis-protocols/wiki/Sample-analysis)
