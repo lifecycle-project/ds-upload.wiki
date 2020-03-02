@@ -17,6 +17,24 @@ The procedure how to amend is displayed in this instruction video:
 Or you can run the steps below:
 
 - Prerequisites
-  - A local cloned copy of the analysis-protocols repository (check: ...)
+  - A working RStudio instance
+  - A project (from version control) which is pointing to the analysis-protocols repository (check: https://github.com/lifecycle-project/analysis-tutorials).
+
+- Open the R-folder in the file-tree
+- Open the data-folder in the file-tree
+- Select the dictionary you want to amend
+- Select the version you want to amend]
+- Select the table you want to amend and select "View file"
+- (in Excel) Amend the variables and categories
+- (in Excel) Save and quit
+- In the git-tab the file is now open]
+- Open the DESCRIPTION-file in on the project-root in the file-tree
+- Bump a minor version (so x.X.x) capital X is the minor version
+- Amend the changelogs (depending on if you amended the core- or outcome variables
+  Changelogs are situated on the project-root as well
+- Save the changelogs
+- Now you need to commit the changes (check: https://github.com/lifecycle-project/analysis-tutorials/blob/master/GIT-WORKFLOW.md)
+- Open a pull-request on Github (check: https://github.com/lifecycle-project/analysis-tutorials/blob/master/GIT-WORKFLOW.md)
+- Release the package
 
 
