@@ -33,7 +33,7 @@ Alternatively, execute these commands in your R-console:
 ```R
 library(lifecycleProject)
 lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'my-pw')
-lc.upload(cohort_id = 'dnbc', dict_version = '2_0', data_version = '1_0', data_input_file = 'C:/my-source-file.csv')
+lc.upload(cohort_id = 'dnbc', dict_version = '2_0', dict_kind = 'core', data_version = '1_0', data_input_path = 'C:/my-source-file.csv')
 ```
 
 >**IMPORTANT**: you can run this package for the core variables and for the outcome variables. Each of them requires changing some parameters in the function call. So dict_kind specific 'core' or 'outcome' variables and dict_version specifies the data dictionary version (check the changelogs here: https://github.com/lifecycle-project/analysis-protocols/tree/master/changelogs). 
