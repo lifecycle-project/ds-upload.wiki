@@ -12,13 +12,13 @@ If you can not do the analysis that you want to do with the available variables 
   - yearly-repeated variables
   - weekly-repeated variables
 
-The procedure how to amend is displayed in this instruction video: 
-
-Or you can run the steps below:
-
 - Prerequisites
   - A working RStudio instance
   - A project (from version control) which is pointing to the analysis-protocols repository (check: https://github.com/lifecycle-project/analysis-tutorials).
+
+The procedure how to amend is displayed in this instruction video: 
+
+*Or you can run the steps below:*
 
 - Open the R-folder in the file-tree
 - Open the data-folder in the file-tree
