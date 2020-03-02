@@ -20,6 +20,10 @@ See: [installation guide](https://github.com/lifecycle-project/analysis-protocol
 #### Data dictionary
 To simplify the upload and importing of data dictionaries, LifeCycle has written an R package that carries imports and uploads the data dictionaries and data in one run. When running the package, you need to specify the data dictionary version and the data input file.
 
+**Prerequisites:**
+- To upload the core variables, you need to merge all the variables that are obtained in the dictionary of the core variables. So in general that means merge the data of WP1 and WP3 into one set.
+- To upload the outcome variables, you need to merge all the variables that are obtained in the dictionary of the outcome variables. So in general this means merge the data of WP4, WP5 and WP6 into one set. 
+
 A video guiding you through the process can be found here:
 
 Check youtube channel: [upload data dictionaries and data into opal](https://youtu.be/XBG6-V9lYMI)
@@ -32,9 +36,11 @@ lc.login(hostname = 'https://my-own-opal.org', username = 'admin', password = 'm
 lc.upload(cohort_id = 'dnbc', dict_version = '2_0', data_version = '1_0', data_input_file = 'C:/my-source-file.csv')
 ```
 
+>**IMPORTANT**: you can run this package for the core variables and for the outcome variables. Each of them requires changing some parameters in the function call. So dict_kind specific 'core' or 'outcome' variables and dict_version specifies the data dictionary version (check the changelogs here: https://github.com/lifecycle-project/analysis-protocols/tree/master/changelogs). 
+
 >**IMPORTANT** You can specify your upload format! So you do not have to export to CSV first. Supported upload formats are: 'SPSS', 'SAS', 'STATA' and 'CSV'.
 
-Having run these commands, your data will now be uploaded to Opal. You can now import these data into the tables you created above by running the "lc.populate" function.
+Having run these commands, your data will now be uploaded to Opal. You can now import these data into the tables manually in Opal.
 
 A video guiding you through the process can be found here:
 
