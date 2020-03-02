@@ -26,7 +26,7 @@ To simplify the upload and importing of data dictionaries, LifeCycle has written
 
 A video guiding you through the process can be found here:
 
-Check youtube channel: [upload data dictionaries and data into opal](https://youtu.be/XBG6-V9lYMI)
+Check youtube channel: [upload data dictionaries and data into opal](https://youtu.be/fUrpbstPCsU)
 
 Alternatively, execute these commands in your R-console:
 
