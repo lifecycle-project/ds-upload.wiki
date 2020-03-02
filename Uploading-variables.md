@@ -10,7 +10,7 @@ In order to gain access to data, researchers must sign up to the LifeCycle analy
 * Signup on the [analysis platform](https://analysis.lifecycle-project.eu)
 
 ## For data managers
-Participating cohorts must harmonise data following the data harmonisation manuals provided above, perform quality-control checks on their harmonised data and upload descriptions of harmonisation to the L
+Participating cohorts must harmonise data following the data harmonisation manuals provided above, perform quality-control checks on their harmonised data and upload descriptions of harmonisation to the LifeCycle catalogue. The last step is uploading the data into Opal. The guide below guides you through the process.
 
 ### Installing the LifeCycle R-package
 See: [installation guide](https://github.com/lifecycle-project/analysis-protocols/blob/master/README.md)
