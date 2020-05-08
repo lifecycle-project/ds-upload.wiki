@@ -50,10 +50,10 @@ Check youtube channel: [import data into Opal](https://youtu.be/BKDnIAQzpdY)
 
 Alternatively, execute these actions:
 
-1. Go to Opal webinterface
-2. Login
+1. Navigate to the Opal web interface
+2. Login with you credentials
 3. Select "Projects" 
-4. Select "lifecycle_x_x" 
+4. Select "lifecycle_#cohort#_#dict_kind#_x_x" 
 5. Select "Import"
 6. Choose the CSV-file
 7. Select the target table (depending on your choice regarding the file you have chosen)
@@ -62,6 +62,6 @@ Alternatively, execute these actions:
 10. Determine that you all variables are matched, otherwise you need to fix your source-data first
     **IMPORTANT**: make sure no NEW variables are introduce
 11. Click on "Finish"
-12. Check the "Task logs"
+12. Check the "Task logs" (on the left side of the screen, in the icon bar)
 
 It will match your data dictionary and determine which variables are matched or not. You can re-upload the source files as often as needed.
