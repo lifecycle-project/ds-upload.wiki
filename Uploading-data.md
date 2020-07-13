@@ -1,1 +1,1 @@
-Check: https://lifecycle-project.github.io/ds-upload
+Check: [upload data into DataSHIELD backend](https://lifecycle-project.github.io/ds-upload/articles/DSUpload.html)
