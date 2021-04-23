@@ -5,7 +5,7 @@ When you want to join LifeCycle please following the protocol below.
 ### 1. Joining the analysis platform as part of LifeCycle
 * Harmonise your data according to the [harmonisation guide]()
 * Uploaded the [LifeCycle variables](https://lifecycle-project.github.io/ds-upload) and harmonised data
-* Setup a VM’s according this specification (https://tinyurl.com/ybfef45y)
+* Setup a VM’s according this specification (https://galaxy.ansible.com/molgenis/armadillo)
 * Configure an update scheme to update you Opal with security updates
 * Setup firewall rules which only make the instance available for your own network
 * Setup firewall rules to connect with the analysis server
